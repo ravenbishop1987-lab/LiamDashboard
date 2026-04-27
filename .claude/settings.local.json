@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node --check src/index.js)",
+      "Bash(node --check seed.js)",
+      "Bash(node --check src/services/systemeService.js)",
+      "Bash(node --check src/routes/systeme.js)",
+      "WebSearch",
+      "WebFetch(domain:rollout.com)",
+      "WebFetch(domain:help.systeme.io)",
+      "Bash(node --check src/routes/webhook.js)",
+      "Bash(npm run *)"
+    ]
+  }
+}
